@@ -1,0 +1,54 @@
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+} 
+
+body {
+background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+
+}
+
+canvas {
+ 
+ 
+  box-shadow: 0 0 5px black;
+}
+
+
+
+.wrapper, .canvas, .control {
+   max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+   display: flex;
+   justify-content: space-around;
+   align-items: center ;
+   font-family: sans-serif;
+   font-size: 30px ;
+   font-weight: 700;
+   color: #ffff;
+}
+
+.wrapper {
+   margin-top: 50px;
+}
+
+.canvas, .control {
+
+   justify-content: center;
+   margin-top: 2rem;
+}
+
+.button {
+   width: 200px;
+   padding: 10px 20px;
+   border: none ;
+   background-color: blue;
+   color: #ffff;
+   font-family: sans-serif;
+   font-size: 30px;
+   font-weight: 700;
+
+}
